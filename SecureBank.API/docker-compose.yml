@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: securebank-sql
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=SecureBank@123!
+    ports:
+      - "1433:1433"
+    volumes:
+      - sql_data:/var/opt/mssql
+    healthcheck:
+      test: [ "CMD", "/opt/mssql-tools/bin/sqlcmd", "-U", "sa", "-P", "SecureBank@123!", "-Q", "SELECT 1" ]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: securebank-api
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=SecureBankDb;User Id=sa;Password=SecureBank@123!;TrustServerCertificate=True;
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+
+  client:
+    build:
+      context: ../SecureBank.Client
+      dockerfile: Dockerfile
+    container_name: securebank-client
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+
+volumes:
+  sql_data:

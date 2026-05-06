@@ -1,0 +1,12 @@
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\bin\Debug\net10.0\SecureBank.Domain.deps.json
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\bin\Debug\net10.0\SecureBank.Domain.dll
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\bin\Debug\net10.0\SecureBank.Domain.pdb
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.csproj.AssemblyReference.cache
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.AssemblyInfoInputs.cache
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.AssemblyInfo.cs
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.csproj.CoreCompileInputs.cache
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.dll
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\refint\SecureBank.Domain.dll
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\SecureBank.Domain.pdb
+C:\z\ps\id\SecureBank.API\src\SecureBank.Domain\obj\Debug\net10.0\ref\SecureBank.Domain.dll
